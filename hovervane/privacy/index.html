@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hovervane — Privacy Policy</title>
+<style>
+  :root { --bg: #F2F5FA; --text: #0E1626; --muted: #566178; --line: #D3DBE8; --accent: #0B84C6; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #0A1120; --text: #EAF0FA; --muted: #93A0B8; --line: #24314C; --accent: #4FC3F7; } }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { font-size: 28px; margin: 0 0 4px; }
+  h2 { font-size: 19px; margin: 28px 0 6px; }
+  p, li { color: var(--muted); }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+<h1>Hovervane Privacy Policy</h1>
+<p>Effective: December 5, 2026 · Developer: MVV Apps · Contact: <a href="mailto:mvvapps.dev@gmail.com">mvvapps.dev@gmail.com</a></p>
+
+<p>Hovervane is a flying forecast for drone pilots: it rates every hour against your drone's wind and temperature limits and shows wind at flying heights, the Kp index and visible satellites. It has no accounts and shows no ads.</p>
+
+<h2>Data stored on your phone</h2>
+<p>Your drone profiles, flying spots and settings are stored only on your phone. So that the home-screen widget and alerts work without background location, the app also keeps the last position it used for "My location" on your phone. We do not upload any of this. Uninstalling the app deletes it.</p>
+
+<h2>Location</h2>
+<p>If you allow location, the app uses it while it is open ("while using the app") to show the forecast where you are. It never tracks you in the background. The name of the place shown for your position comes from your phone's built-in geocoding service.</p>
+
+<h2>Forecast requests</h2>
+<p>To show the forecast, the nearest airport observation, space weather and satellites, the app sends the coordinates of the spot you are looking at (your position or a saved spot) to our server. The server uses them only to answer the request: weather comes from our own copy of the open weather models (ECMWF, NOAA, Météo-France via Open-Meteo), airport observations from aviationweather.gov, the Kp index from NOAA SWPC and satellite orbits from CelesTrak. Our server keeps short-lived caches of answers by rounded coordinates and standard technical logs (IP address, time, request) for up to 14 days for security and troubleshooting. We do not build profiles or sell data.</p>
+<p>The map for choosing a spot is loaded from OpenFreeMap (OpenStreetMap data); it receives normal web requests for map tiles.</p>
+
+<h2>Widget and alerts</h2>
+<p>The widget and the evening "good window tomorrow" alert are refreshed in the background about once an hour with the same forecast request for your active spot. Notifications are created on your phone; nothing else is sent for them. You can turn alerts off in More or in Android settings.</p>
+
+<h2>Purchases</h2>
+<p>Subscriptions are processed by Google Play. We use RevenueCat to check whether your subscription is active; it receives an anonymous app user ID and purchase receipts, not your name or payment details.</p>
+
+<h2>App updates</h2>
+<p>The app downloads small updates through Expo Updates. To do this it sends a random installation ID, the app version and the device platform; no personal data.</p>
+
+<h2>Children</h2>
+<p>Hovervane is not directed at children under 13.</p>
+
+<h2>Your choices and deletion</h2>
+<p>You can delete spots and drones in the app at any time, or uninstall it to remove everything stored on your phone. To ask about server logs, write to <a href="mailto:mvvapps.dev@gmail.com">mvvapps.dev@gmail.com</a>.</p>
+
+<h2>Changes and contact</h2>
+<p>We will post any changes on this page. Questions: <a href="mailto:mvvapps.dev@gmail.com">mvvapps.dev@gmail.com</a>.</p>
+</main>
+</body>
+</html>

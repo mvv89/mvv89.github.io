@@ -7,3 +7,4 @@ Public pages for the MVV Apps portfolio (privacy policies for Google Play). Serv
 - `shotday/privacy/index.html` — copy of `GLP1Tracker/store/privacy-policy.html`; after editing the source, copy it here and push.
 - `pawhunt/privacy/index.html` — copy of `PawHunt/store/privacy-policy.html`; after editing the source, copy it here and push.
 - `dustling/privacy/index.html` — copy of `HomeChores/store/privacy-policy.html`; after editing the source, copy it here and push.
+- `hovervane/privacy/index.html` — copy of `Hovervane/store/privacy-policy.html`; after editing the source, copy it here and push.

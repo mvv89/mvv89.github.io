@@ -319,6 +319,18 @@ $('wa').onclick = () => {
 };
 
 // ---------- запуск ----------
+// Свежее расписание — у сервера. Если он молчит 3 секунды или недоступен, берём копию рядом со страницей.
+async function schedule() {
+  const get = async u => {
+    const r = await fetch(u);
+    if (!r.ok) {
+      throw new Error(r.status);
+    }
+    return r.json();
+  };
+  const live = get(`${API}schedule`).catch(() => null);
+  return await Promise.race([live, new Promise(r => setTimeout(r, 3000))]) || get('z.json').catch(() => live);
+}
 function route() {
   const id = +new URLSearchParams(location.search).get('c');
   const x = zones.find(a => a.id === id || a.also.includes(id));
@@ -353,7 +365,7 @@ setInterval(() => z && !document.hidden && render(), 60e3);
 const src = (qs.get('s') || '').slice(0, 12);
 track(src === 'push' ? 'push_open' : 'open', null, src);
 try {
-  const j = await (await fetch('z.json')).json();
+  const j = await schedule();
   const lists = j.p.map(parse);
   zones = index(j.z.map(([id, name, p, also]) => ({ id, name, title: pretty(name), list: lists[p], also: also || [] })));
   $('act').textContent = `, leído el ${fecha(Date.parse(j.u))}`;
